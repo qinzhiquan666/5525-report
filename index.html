@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>我的 5525 大报告 · 五月天歌迷自制</title>
+  <meta name="description" content="在 162 场里，你去过几场？选场次、答几道题，生成属于你的五月天 5525 大报告。歌迷自制，非官方出品。">
+  <meta name="theme-color" content="#1263d8">
+  <meta property="og:title" content="我的 5525 大报告">
+  <meta property="og:description" content="在 162 场里，你去过几场？生成属于你的五月天 5525 大报告。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23fffdf4'/%3E%3Cpath%20transform='translate(11.74%207.0)%20scale(0.14418)'%20d='M280.9%2094.7L281%2095.8L281%20337.8L281%20338.6L280.9%20339.4L280.7%20340.1L280.5%20340.9L280.2%20341.6L279.8%20342.3L279.4%20343L278.9%20343.6L278.4%20344.2L277.8%20344.7L277.2%20345.2L276.5%20345.6L275.8%20346L275.1%20346.3L274.3%20346.5L273.6%20346.7L272.8%20346.8L272%20346.8L161.8%20346.8L144.2%20328.8L144.7%20328.8L140.5%20324.7L136.3%20328.8L136.8%20328.8L119.2%20346.8L9%20346.8L8.2%20346.8L7.4%20346.7L6.7%20346.5L5.9%20346.3L5.2%20346L4.5%20345.6L3.8%20345.2L3.2%20344.7L2.6%20344.2L2.1%20343.6L1.6%20343L1.2%20342.3L0.8%20341.6L0.5%20340.9L0.3%20340.1L0.1%20339.4L0%20338.6L0%20337.8L0%2095.8L0%2095L0.3%2093.7L0.5%2092.7L0.8%2092L1.5%2090.8L2%2090.2L2.5%2089.6L3.1%2089L3.7%2088.5L4.3%2088.1L5%2087.7L5.9%2087.3L6.7%2087.1L7.4%2086.9L8.2%2086.8L9%2086.8L9.8%2086.8L10.6%2086.9L11.3%2087.1L12.1%2087.3L12.8%2087.6L13.5%2088L14.2%2088.4L14.8%2088.9L91.2%20162.1L133.5%206.6L133.8%205.9L134.1%205.2L134.4%204.5L134.8%203.8L135.3%203.2L135.9%202.6L136.4%202.1L137.1%201.6L137.7%201.2L138.4%200.8L139.2%200.5L139.9%200.3L140.7%200.1L141.5%200L142.2%200L143%200L143.8%200.1L144.6%200.3L145.3%200.6L146%200.9L146.7%201.2L147.4%201.7L148%202.1L148.6%202.7L149.1%203.2L149.6%203.9L150%204.5L150.4%205.2L150.7%206L150.9%206.7L191.3%20160.7L265.8%2089.3L266.8%2088.4L267.7%2087.9L268.9%2087.3L269.9%2087.1L271.2%2086.8L272.2%2086.8L273.6%2086.9L274.5%2087.2L275.8%2087.6L276.7%2088.1L277.8%2088.9L278.5%2089.6L279.4%2090.6L279.9%2091.5L280.5%2092.7L280.7%2093.7ZM170.8%20328.8L216.8%20328.8L181.7%20194.8L149%20226.1L149%20308ZM131%20225.2L100.6%20196L64.5%20328.8L110.2%20328.8L131%20308.9ZM196.5%20180.6L235.4%20328.8L263%20328.8L263%20116.9ZM176.4%20174.9L142%2043.8L106%20176.3L140.5%20209.3ZM18%20116.9L18%20328.8L45.8%20328.8L85.8%20181.9Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css?v=103">
+</head>
+<body>
+  <!-- 天空：白天、黄昏、夜晚三层叠在一起，内容在 app.js 里画 -->
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <main class="app" id="app"></main>
+  <noscript>这个页面需要开启 JavaScript 才能生成报告。</noscript>
+
+  <!-- 改了 js 或 css 之后，把下面的 ?v=103 改成更大的数字，歌迷的手机才会加载新版本 -->
+  <!-- 用普通 script 而不是模块，是为了双击 index.html 也能直接打开 -->
+  <script src="js/data-shows.js?v=103"></script>
+  <script src="js/data-setlist.js?v=103"></script>
+  <script src="js/data-songs.js?v=103"></script>
+  <script src="js/data-quiz.js?v=103"></script>
+  <script src="js/data-results.js?v=103"></script>
+  <script src="js/data-art.js?v=103"></script>
+  <script src="js/data-site.js?v=103"></script>
+  <script src="js/data-cake.js?v=103"></script>
+  <script src="js/report.js?v=103"></script>
+  <script src="js/qrcode.js?v=103"></script>
+  <script src="js/poster.js?v=103"></script>
+  <script src="js/sfx.js?v=103"></script>
+  <script src="js/app.js?v=103"></script>
+</body>
+</html>
